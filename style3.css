@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+    
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    /* background-color: gray; */
+}
+.container{
+    position: relative;
+    color: gray;
+}
+.clock{
+    height: 650px;
+    width: 650px;
+    border-radius: 50%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.clock span{
+    position: absolute;
+    transform: rotate(calc(371deg * var(--i)));
+    inset: 45px;
+    text-align: center;
+}
+.clock .month-days{
+    height: 480px;
+    width: 480px;
+    border-radius: 50%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+.clock .month-days span{
+    position: absolute;
+    transform: rotate(calc(40deg * var(--j)));
+    inset: 100px;
+    text-align: center; 
+    
+}
+
+.clock .week-days{
+    height: 220px;
+    width: 220px;
+    border-radius: 50%;
+    background-color: red;
+}
+.clock .week-days span{
+    position: absolute;
+    transform: rotate(calc(40deg * var(--k)));
+    inset: 40px;
+    text-align: center;
+}

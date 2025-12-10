@@ -1,0 +1,21 @@
+.button{
+    padding: 30px;
+    width: 100px;
+    background-color: green;
+    color: white;
+    font-size: 24px;
+    border-radius: 6px;
+    border: 0px;
+    font-weight: bold;
+}
+.row input{
+    height: 75px;
+    width: 302px;
+}
+.row{
+    margin-bottom: 5px;
+}
+.border-cal{
+    border: 1px solid black;
+    width: 423px;
+}

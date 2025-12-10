@@ -1,0 +1,169 @@
+body{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+}
+
+.circle1{
+    height: 780px;
+    width: 780px;
+    background-color: #1f1f1f;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    color: grey;
+
+    /* shadow + gap */
+    box-shadow: 0 0 30px rgba(0,0,0,0.6);
+}
+
+.circle2{
+    height: 650px;
+    width: 650px;
+    background-color: #1f1f1f;
+    border-radius: 50%;
+    position: absolute;
+    color: grey;
+
+    /* GAP + SHADOW */
+    box-shadow: 
+        0 0 5px ,#262626
+        0 0 0 8px  ;     /* THIS CREATES CLEAN GAP */
+}
+
+.circle3{
+    height: 510px;
+    width: 510px;
+    background-color: #1f1f1f;
+    border-radius: 50%;
+    position: absolute;
+    color: gray;
+
+    /* GAP + SHADOW */
+    box-shadow: 
+         0 0 5px ,#262626
+        0 0 0 8px  ;
+}
+
+.inner-circle{
+    height: 340px;
+    width: 340px;
+    background-color: #1f1f1f;
+    border-radius: 50%;
+    position: absolute;
+
+    /* inner glow + gap */
+    box-shadow:
+        0 0 11px ,#262626
+        0 0 0 11px  ;
+}
+
+.number{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform-origin: center;
+    --angle: calc(var(--i) * 11.6129032258deg);
+    transform:
+      translate(-50%, -50%)
+      rotate(var(--angle))
+      translate(0, -357px)
+      rotate(calc(0* var(--angle)));
+    font-size: 20px;
+    font-weight: 600;
+    white-space: nowrap;
+    user-select: none;
+    z-index: 10;
+}
+
+.m{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    font-size: 22px;
+    font-weight: 600;
+    --angle: calc(var(--j) * 30deg);
+    transform:
+      translate(-50%, -50%)
+      rotate(var(--angle))
+      translate(0, -290px)
+      rotate(calc(0 * var(--angle)));
+    z-index: 11;
+}
+
+.w{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    font-size: 22px;
+    font-weight: 600;
+    --angle: calc(var(--k) * 51.428deg);
+    transform:
+      translate(-50%, -50%)
+      rotate(var(--angle))
+      translate(0, -210px)
+      rotate(calc(0 * var(--angle)));
+    z-index: 12;
+}
+
+.center-dot{
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    background-color: white;
+    border-radius: 50%;
+    z-index: 9999;
+
+    box-shadow: 0 0 10px rgba(0,0,0,0.6);
+}
+
+.hour-hand, .minute-hand, .second-hand{
+    --rotate: 0deg;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform-origin: bottom;
+    transform: translate(-50%, -100%) rotate(var(--rotate));
+    z-index: 2000;
+    
+}
+
+.hour-hand{
+    width: 12px;
+    height: 120px;
+    background-color: white;
+}
+
+.minute-hand{
+    width: 10px;
+    height: 152px;
+    background-color: white;
+}
+
+.second-hand{
+    width: 4px;
+    height: 160px;
+    background-color: white;
+}
+.circle1,.circle2, .circle3 {
+    transition: 1s ease-in-out; 
+}
+.active {
+    color: #00eaff !important;
+    font-weight: 800 !important;
+    text-shadow: 0 0 12px #00eaff;
+}
+
+.date-container{
+    position: absolute;
+    right: 100px;
+    top: 100px;
+    /* height: 40px;
+    width: 100px; */
+}
+
